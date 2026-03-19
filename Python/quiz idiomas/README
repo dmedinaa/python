@@ -1,0 +1,21 @@
+# 🌍 Quiz de Idiomas Dinâmico (Inglês e Francês)
+
+Um script interativo em Python desenvolvido para testar e expandir o vocabulário em Inglês e Francês. Diferente de um quiz estático, este projeto gera perguntas infinitas consumindo dados em tempo real.
+
+O programa utiliza geração aleatória de palavras e se conecta a uma API de tradução para criar os desafios na hora, servindo como uma ferramenta prática para auxiliar na fluência e nos estudos diários de idiomas.
+
+## 🚀 Funcionalidades
+* **Geração Infinita:** Sorteia palavras aleatórias em inglês nativamente.
+* **Tradução em Tempo Real:** Consome o motor do Google Tradutor nos bastidores para buscar as traduções equivalentes em Português e Francês.
+* **Loop Interativo:** Permite jogar múltiplas rodadas sem reiniciar o script.
+
+## 🛠️ Tecnologias e Bibliotecas
+* **Python 3**
+* "wonderwords": Para a geração dinâmica do vocabulário em inglês.
+* "deep-translator": Para realizar as requisições de tradução via API de forma automatizada.
+
+## ⚙️ Como rodar o projeto na sua máquina
+
+1. Clone este repositório:
+```bash
+git clone [https://github.com/SEU-USUARIO/quiz-idiomas-dinamico.git](https://github.com/SEU-USUARIO/quiz-idiomas-dinamico.git)
